@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">Becoming Her</string>
+    <string name="header_eyebrow">YOUR PERSONAL DAILY COMPANION</string>
+    <string name="header_tagline">Growing in grace, one day at a time.</string>
+    <string name="header_progress_label">TODAY\'S PROGRESS</string>
+    <string name="footer_caption">Becoming Her  •  Faith  •  Wellness  •  Purpose</string>
+
+    <string name="nav_today">Today</string>
+    <string name="nav_faith">Faith</string>
+    <string name="nav_wellness">Wellness</string>
+    <string name="nav_cycle">Cycle</string>
+    <string name="nav_journal">Journal</string>
+
+    <string name="today_title">Hello, beautiful!</string>
+    <string name="today_subtitle">A new day to become who you\'re meant to be.</string>
+    <string name="today_checklist_title">Today\'s checklist</string>
+    <string name="today_add_task_hint">Add an everyday task…</string>
+    <string name="today_add_button">Add</string>
+    <string name="today_reward_title">Your reward corner</string>
+    <string name="today_reward_hint">A favourite treat, a new book…</string>
+    <string name="today_reward_save">Save my reward</string>
+    <string name="today_empty_tasks">No tasks yet. Add a gentle intention for today.</string>
+    <string name="cd_delete_task">Remove task</string>
+
+    <string name="faith_title">Time with God</string>
+    <string name="faith_scripture_label">TODAY\'S SCRIPTURE  •  KJV</string>
+    <string name="faith_scripture_ref">Proverbs 3:5–6</string>
+    <string name="faith_scripture_text">“Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.”</string>
+    <string name="faith_scripture_note">A reminder to trust God through every season.</string>
+    <string name="faith_devotion_title">My daily devotion</string>
+    <string name="faith_prayer_morning">Morning prayer</string>
+    <string name="faith_bible_reading">Bible reading</string>
+    <string name="faith_quiet_time">Quiet time and meditation</string>
+    <string name="faith_prayer_evening">Evening gratitude prayer</string>
+    <string name="faith_reflection_title">Today\'s reflection</string>
+    <string name="faith_reflection_hint">What is God teaching me today?</string>
+    <string name="faith_reflection_save">Save reflection</string>
+
+    <string name="wellness_title">Care for your body</string>
+    <string name="wellness_water_title">Water tracker</string>
+    <string name="wellness_glasses_logged">glasses logged</string>
+    <string name="wellness_daily_goal">daily goal</string>
+    <string name="wellness_goal_label">Daily goal (glasses)</string>
+    <string name="wellness_add_glass">+ Add a glass</string>
+    <string name="wellness_undo">Undo</string>
+    <string name="wellness_habits_title">Daily health habits</string>
+    <string name="wellness_vitamin">I took my vitamin</string>
+    <string name="wellness_exercise">I moved my body today</string>
+    <string name="wellness_exercise_note_hint">Walk, stretch, dance…</string>
+    <string name="wellness_tip_title">Women\'s wellness tip</string>
+    <string name="wellness_tip_body">Regular meals, adequate sleep, hydration and enjoyable movement support general wellbeing. Needs can vary across the cycle. Take supplements according to their label or a health professional\'s advice.</string>
+
+    <string name="cycle_title">My cycle</string>
+    <string name="cycle_subtitle">A private place to record your cycle and notice patterns.</string>
+    <string name="cycle_log_title">Log period dates</string>
+    <string name="cycle_start_label">Period start date</string>
+    <string name="cycle_end_label">Period end date (optional)</string>
+    <string name="cycle_save_period">Save period entry</string>
+    <string name="cycle_no_entry">No entry saved yet.</string>
+    <string name="cycle_settings_title">Cycle settings</string>
+    <string name="cycle_length_label">Typical cycle length (days)</string>
+    <string name="cycle_period_length_label">Typical period length (days)</string>
+    <string name="cycle_save_settings">Save settings</string>
+    <string name="cycle_prediction_empty">Add a period start date to see an estimate.</string>
+    <string name="cycle_feeling_title">How am I feeling?</string>
+    <string name="cycle_notes_hint">Other changes or notes…</string>
+    <string name="cycle_save_symptoms">Save today\'s log</string>
+    <string name="cycle_history_title">Recent entries</string>
+    <string name="cycle_disclaimer">Cycle and fertile-window predictions are estimates and may be inaccurate. Do not use this tracker as contraception or for diagnosis. Seek medical advice for severe pain, unusually heavy bleeding or concerning changes.</string>
+
+    <string name="journal_title">My little journal</string>
+    <string name="journal_gratitude_title">Gratitude for today</string>
+    <string name="journal_gratitude_hint">Three things I\'m grateful for…</string>
+    <string name="journal_save_gratitude">Save gratitude</string>
+    <string name="journal_privacy_title">Your privacy</string>
+    <string name="journal_privacy_body">Entries are stored privately in an on-device database on this phone. Uninstalling the app or clearing app storage may erase them. Use export below to keep a personal backup file.</string>
+    <string name="journal_export">Export my data</string>
+    <string name="journal_clear">Clear all data</string>
+    <string name="journal_clear_dialog_title">Clear all data?</string>
+    <string name="journal_clear_dialog_body">This will permanently delete your tasks, devotion notes, water logs, cycle entries, mood logs, and gratitude journal stored on this device.</string>
+    <string name="journal_clear_confirm">Clear everything</string>
+    <string name="journal_cancel">Cancel</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_pick_date">Pick date</string>
+</resources>

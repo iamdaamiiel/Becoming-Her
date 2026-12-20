@@ -1,0 +1,6 @@
+{
+  "name": "Becoming Her",
+  "description": "A personal daily companion for faith, wellness, cycle tracking, and gratitude journaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

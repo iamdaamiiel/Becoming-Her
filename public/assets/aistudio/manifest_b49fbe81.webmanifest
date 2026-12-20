@@ -1,0 +1,9 @@
+{
+  "name": "Becoming Her",
+  "short_name": "Becoming Her",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffaf7",
+  "theme_color": "#541b35",
+  "description": "Faith, wellness and everyday growth."
+}

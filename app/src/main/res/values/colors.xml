@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wine_primary">#FF541B35</color>
+    <color name="wine_dark">#FF4A172F</color>
+    <color name="wine_light">#FF71334E</color>
+    <color name="rose_soft">#FFF3DCE4</color>
+    <color name="cream_bg">#FFFFFAF7</color>
+    <color name="ink_dark">#FF35242C</color>
+</resources>
